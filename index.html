@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jemar Balderas | Portfolio</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+.profile-container{
+    width:220px;
+    height:220px;
+    margin:0 auto 30px;
+    border-radius:50%;
+    padding:6px;
+    background:linear-gradient(
+        135deg,
+        #00c6ff,
+        #0072ff,
+        #00c6ff
+    );
+    box-shadow:
+        0 0 20px #00c6ff,
+        0 0 40px rgba(0,198,255,.6),
+        0 0 70px rgba(0,198,255,.3);
+    animation:ringGlow 3s ease-in-out infinite;
+}
+
+.profile-img{
+    width:100%;
+    height:100%;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid #050816;
+}
+
+@keyframes ringGlow{
+
+    0%{
+        box-shadow:
+        0 0 15px #00c6ff,
+        0 0 30px rgba(0,198,255,.4);
+    }
+
+    50%{
+        box-shadow:
+        0 0 30px #38bdf8,
+        0 0 60px rgba(56,189,248,.8);
+    }
+
+    100%{
+        box-shadow:
+        0 0 15px #00c6ff,
+        0 0 30px rgba(0,198,255,.4);
+    }
+
+}
+
+body{
+background:linear-gradient(135deg,#020617,#071b38,#000814);
+color:white;
+}
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+background:rgba(0,0,0,.6);
+backdrop-filter:blur(12px);
+z-index:100;
+}
+
+.glow{
+color:#38bdf8;
+text-shadow:0 0 15px #38bdf8;
+}
+
+.card{
+background:#0f172a;
+border:1px solid rgba(56,189,248,.2);
+border-radius:20px;
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 25px rgba(56,189,248,.6);
+}
+
+.skill{
+background:#1e293b;
+padding:12px 25px;
+border-radius:30px;
+transition:.3s;
+}
+
+.skill:hover{
+background:#38bdf8;
+color:black;
+transform:scale(1.08);
+box-shadow:0 0 20px #38bdf8;
+}
+
+.btn{
+background:#38bdf8;
+padding:12px 28px;
+border-radius:30px;
+font-weight:bold;
+color:black;
+transition:.3s;
+display:inline-block;
+}
+
+.btn:hover{
+box-shadow:0 0 20px #38bdf8;
+transform:translateY(-4px);
+}
+
+section{
+padding:80px 8%;
+}
+
+footer{
+padding:30px;
+text-align:center;
+color:#94a3b8;
+}
+
+</style>
+</head>
+
+<body>
+<!-- Navigation -->
+<nav class="hidden md:flex fixed top-0 left-0 w-full bg-black/80 backdrop-blur-lg z-50">
+    <div class="max-w-7xl mx-auto w-full flex justify-center py-5">
+        <ul class="flex gap-12 text-white text-xl font-medium">
+            <li><a href="#home" class="hover:text-sky-400 transition">Home</a></li>
+            <li><a href="#about" class="hover:text-sky-400 transition">About</a></li>
+            <li><a href="#skills" class="hover:text-sky-400 transition">Skills</a></li>
+            <li><a href="#projects" class="hover:text-sky-400 transition">Projects</a></li>
+            <li><a href="#contact" class="hover:text-sky-400 transition">Contact</a></li>
+        </ul>
+    </div>
+</nav>
+
+<!-- HOME -->
+<section id="home" class="flex flex-col justify-center items-center text-center px-6 py-24">
+<div class="max-w-3xl">
+  
+  <div class="profile-container">
+    <img src="jemar.jpeg" alt="Profile" class="profile-img">
+</div>
+
+<h3 class="text-center text-2xl text-sky-400">
+Hello, I'm
+</h3>
+
+<h1 class="text-center text-6xl font-bold glow mt-2">
+Jemar Balderas
+</h1>
+
+<h2 class="text-center text-3xl mt-4">
+BS Information Technology
+</h2>
+
+<p class="text-gray-300 mt-6 max-w-2xl mx-auto leading-8 text-lg">
+I am an aspiring Web Developer and Programmer passionate about building
+responsive websites, developing systems, and continuously learning new
+technologies.
+</p>
+<div class="mt-8">
+    <a href="#projects" class="btn">
+        View Projects
+    </a>
+</div>
+
+</div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+
+<h2 class="text-4xl font-bold glow mb-10">
+About Me
+</h2>
+
+<div class="card p-10">
+
+<p class="text-gray-300 leading-8">
+
+I am Jemar Balderas, a Bachelor of Science in Information Technology student. I enjoy designing modern websites, creating management systems, and solving real-world problems through programming.
+
+I continue improving my skills in front-end development, databases, and software development to become a professional developer.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- SKILLS -->
+
+<section id="skills">
+
+<h2 class="text-4xl font-bold glow mb-10">
+Skills
+</h2>
+
+<div class="flex flex-wrap gap-5">
+
+<div class="skill">HTML</div>
+
+<div class="skill">CSS</div>
+
+<div class="skill">Bootstrap</div>
+
+<div class="skill">Java</div>
+
+<div class="skill">MySQL</div>
+
+<div class="skill">PHP</div>
+
+
+</div>
+
+</section>
+
+<!-- PROJECTS -->
+
+<section id="projects">
+
+<h2 class="text-4xl font-bold glow mb-10">
+Projects
+</h2>
+
+<div class="grid md:grid-cols-2 gap-8">
+
+<div class="card p-8">
+
+<h3 class="text-2xl font-bold text-sky-400">
+
+LaundryEase Management System
+
+</h3>
+
+<p class="mt-4 text-gray-300">
+
+LaundryEase is a comprehensive web-based laundry management system that automates customer management, transaction processing, payment handling, laundry tracking, receipt generation, and reporting.Click "See Details" and put the Username "Admin" and for the password is "Admin092006"
+
+</p>
+
+<a href="https://jamesyu092006-create.github.io/LaundryManagementSystem/" class="btn mt-6">
+View Project
+</a>
+
+</div>
+
+<div class="card p-8">
+
+<h3 class="text-2xl font-bold text-sky-400">
+ LaundryEase Management System-Java based System
+
+</h3>
+
+<p class="mt-4 text-gray-300">
+LaundryEase is a Java-based Laundry Management System designed to automate and simplify laundry shop operations. The system allows users to manage customer records, process laundry transactions, calculate service costs automatically, and store data securely using a MySQL database. It features CRUD operations, user authentication, search functionality, and role-based access for Admin and User accounts, improving efficiency, accuracy, and organization in laundry business management.
+
+</p>
+
+<a href="https://drive.google.com/drive/folders/18c-gkmww_2zSIQ7h7XD3NqO8cd17AVjY" class="btn mt-6">
+View Project
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+<h2 class="text-4xl font-bold glow mb-10">
+Contact Me
+</h2>
+
+<div class="card p-10">
+
+<p class="mb-4">
+
+📧 Email:
+<strong>jemarbalderas23@email.com</strong>
+
+</p>
+
+<p class="mb-4">
+
+📱 Phone:
+<strong>09126726248</strong>
+
+</p>
+
+<p class="mb-4">
+
+💻 GitHub:
+<strong>github.com/jemarbalderas23-sys</strong>
+
+</p>
+
+<p>
+
+📘 Facebook:
+<strong>facebook.com/Jemar Balderas</strong>
+
+</p>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 Jemar Balderas | BS Information Technology | Web Developer & Programmer
+
+</footer>
+
+</body>
+</html>
